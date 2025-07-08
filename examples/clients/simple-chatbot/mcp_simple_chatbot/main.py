@@ -304,6 +304,8 @@ class ChatSession:
         """
         import json
 
+import utils.transport
+import utils.session
         try:
             tool_call = json.loads(llm_response)
             if "tool" in tool_call and "arguments" in tool_call:
