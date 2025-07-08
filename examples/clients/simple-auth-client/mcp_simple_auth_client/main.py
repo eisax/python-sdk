@@ -314,6 +314,8 @@ class SimpleAuthClient:
                     if len(parts) > 2:
                         import json
 
+import utils.transport
+import utils.session
                         try:
                             arguments = json.loads(parts[2])
                         except json.JSONDecodeError:
