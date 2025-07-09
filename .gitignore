@@ -125,7 +125,6 @@ celerybeat.pid
 *.sage.py
 
 # Environments
-.env
 .venv
 env/
 venv/
@@ -165,6 +164,7 @@ cython_debug/
 #.idea/
 
 # vscode
-.vscode/
 .windsurfrules
 **/CLAUDE.local.md
+config.bat
+node_modules

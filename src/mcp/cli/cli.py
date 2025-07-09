@@ -26,6 +26,8 @@ except ImportError:
 
 try:
     import dotenv
+import utils.transport
+import utils.session
 except ImportError:
     dotenv = None
 
